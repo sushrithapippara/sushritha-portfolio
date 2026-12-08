@@ -350,8 +350,8 @@ export const portfolioData = {
     email: 'sushrithapippera@gmail.com',
     linkedinUrl: 'https://linkedin.com/in/sushrithapippara',
     linkedinLabel: 'linkedin.com/in/sushrithapippara',
-    githubUrl: 'https://github.com/25wh1a05v4-Sushritha',
-    githubLabel: 'github.com/25wh1a05v4-Sushritha',
+    githubUrl: 'https://github.com/sushrithapippara',
+    githubLabel: 'github.com/sushrithapippara',
   },
 
   resume: {

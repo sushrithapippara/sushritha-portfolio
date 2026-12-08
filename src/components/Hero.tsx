@@ -131,7 +131,7 @@ export function Hero({ theme, onToggleTheme, onOpenResumePreview }: HeroProps) {
                     <span>GitHub</span>
                   </span>
                   <span className="text-xs text-slate-500 dark:text-slate-400">
-                    25wh1a05v4-Sushritha
+                    sushrithapippara
                   </span>
                 </a>
 

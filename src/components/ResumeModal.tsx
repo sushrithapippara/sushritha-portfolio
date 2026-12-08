@@ -98,7 +98,31 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
                 {profile.headline}
               </p>
               <p className="mt-2 text-xs text-slate-700">
-                Email: {contact.email} | LinkedIn: {contact.linkedinLabel} | GitHub: {contact.githubLabel}
+                Email:{' '}
+                <a
+                  href={`mailto:${contact.email}`}
+                  className="underline decoration-slate-300 underline-offset-2 hover:text-[#142B4A]"
+                >
+                  {contact.email}
+                </a>{' '}
+                | LinkedIn:{' '}
+                <a
+                  href={contact.linkedinUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-slate-300 underline-offset-2 hover:text-[#142B4A]"
+                >
+                  {contact.linkedinLabel}
+                </a>{' '}
+                | GitHub:{' '}
+                <a
+                  href={contact.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-slate-300 underline-offset-2 hover:text-[#142B4A]"
+                >
+                  {contact.githubUrl}
+                </a>
               </p>
             </header>
 
